@@ -3,11 +3,11 @@ requires = ["hatchling>=1.24.0"]
 build-backend = "hatchling.build"
 
 [project]
-name = "mcp_arena"
+name = "iflow-mcp_satyamsingh8306-mcp_arena"
 version = "0.2.3"
 description = "An opinionated Python library for building MCP (Model Context Protocol) servers with presets, agents, and tools."
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 license = { text = "MIT" }
 
 authors = [
@@ -20,7 +20,7 @@ classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
-    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.11",
     "Operating System :: OS Independent"
 ]
 
@@ -92,17 +92,17 @@ whatsapp = [
 
 # Email services group
 email = [
-    "mcp_arena[gmail,outlook]"
+    "iflow-mcp_satyamsingh8306-mcp_arena[gmail,outlook]"
 ]
 
 # Messaging services group
 messaging = [
-    "mcp_arena[slack,whatsapp]"
+    "iflow-mcp_satyamsingh8306-mcp_arena[slack,whatsapp]"
 ]
 
 # Communication services group (all)
 communication = [
-    "mcp_arena[gmail,outlook,slack,whatsapp]"
+    "iflow-mcp_satyamsingh8306-mcp_arena[gmail,outlook,slack,whatsapp]"
 ]
 
 agents = [
@@ -143,11 +143,11 @@ dev = [
 ]
 
 all = [
-    "mcp_arena[agents,vectordb,github,gitlab,bitbucket,postgres,mongodb,redis,docker,kubernetes,local_operation,communication]"
+    "iflow-mcp_satyamsingh8306-mcp_arena[agents,vectordb,github,gitlab,bitbucket,postgres,mongodb,redis,docker,kubernetes,local_operation,communication]"
 ]
 
 complete = [
-    "mcp_arena[all,dev]"
+    "iflow-mcp_satyamsingh8306-mcp_arena[all,dev]"
 ]
 
 # ------------------------
@@ -176,11 +176,11 @@ packages = ["mcp_arena"]
 # ------------------------
 [tool.black]
 line-length = 100
-target-version = ["py312"]
+target-version = ["py311"]
 
 [tool.isort]
 profile = "black"
 
 [tool.mypy]
-python_version = "3.12"
+python_version = "3.11"
 warn_unused_configs = true
